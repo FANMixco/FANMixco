@@ -111,8 +111,6 @@ I enjoy working where technology, strategy, and leadership intersect. Whether ad
 ### Download My Apps for Android and Windows 11
 
 |  App  |Play Store|Galaxy Store|Microsoft Store|Amazon Appstore|Huawei AppGallery|
-
-|  App  |Play Store|Galaxy Store|Microsoft Store|Amazon Appstore|Huawei AppGallery|
 |:----------|:------------:|:------------:|:------------:|:------------:|:------------:|
 |**Toastmasters Timer**|[![Toastmasters Timer](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://play.google.com/store/apps/details?id=tk.supernova.tmtimer.tk.supernova.tmtimer)||[![Toastmasters Timer](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/36Ug2EC)|||
 |**Timeless Stories: Mirrors**|[![Mirrors](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://play.google.com/store/apps/details?id=com.federiconavarrete.tstories.twa)||[![Mirrors](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://apps.microsoft.com/detail/9PL6H4P9JHGX)|[![ts-mirrors](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://www.amazon.com/dp/B0HPXLSCPW/)||
