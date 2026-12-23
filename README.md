@@ -48,7 +48,7 @@ During the last decade, I have led modernization initiatives ranging from legacy
 
 🏅 Created the first Salvadoran folklore book series in English and expanded it into a trilingual collection (English, Spanish, and French), including a pioneering comparative volume connecting Salvadoran and Spanish folklore. Presented internationally through Cervantes Institutes and Salvadoran diplomatic missions.
 
-🏅 Built more than 20 applications with 60,000+ downloads, including the #1 Toastmasters Timer on Google Play worldwide.
+🏅 Built more than 20 applications with 60,000+ downloads worldwide, including the Toastmasters Timer ecosystem with 40,000+ downloads across five major application stores.
 
 🏅 International speaker on enterprise architecture, AI, cloud computing, digital transformation, and innovation.
 
@@ -86,6 +86,30 @@ I enjoy working where technology, strategy, and leadership intersect. Whether ad
 
 [![Build your 1st app with no code](https://img.youtube.com/vi/RzCuuJdDY-A/0.jpg)](https://www.youtube.com/watch?v=RzCuuJdDY-A "Build your 1st app with no code")
 
+### Download My Apps for Android and Windows 11
+
+![Apps](https://img.shields.io/badge/Apps-20%2B-blue)
+![Downloads](https://img.shields.io/badge/Downloads-60K%2B-success)
+![Toastmasters Timer](https://img.shields.io/badge/Toastmasters_Timer-40K%2B-success)
+![App Stores](https://img.shields.io/badge/App_Stores-7%2B-orange)
+
+|  App  |Play Store|Galaxy Store|Microsoft Store|Amazon Appstore|Huawei AppGallery|
+|:----------|:------------:|:------------:|:------------:|:------------:|:------------:|
+|**Toastmasters Timer**|[![Toastmasters Timer](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://play.google.com/store/apps/details?id=tk.supernova.tmtimer.tk.supernova.tmtimer)||[![Toastmasters Timer](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/36Ug2EC)|||
+|**Timeless Stories: Mirrors**|[![Mirrors](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://play.google.com/store/apps/details?id=com.federiconavarrete.tstories.twa)||[![Mirrors](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://apps.microsoft.com/detail/9PL6H4P9JHGX)|[![ts-mirrors](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://www.amazon.com/dp/B0HPXLSCPW/)||
+|**Career Signal Engine**|||[![CSE](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://apps.microsoft.com/detail/9p4nqtp3mj0r)|||
+|**The Mayan Route**|[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://bit.ly/37cTxuR)|[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4u7QgWZ)||[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://amzn.to/3yjg6df)|[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-huawei-appgallery.svg)](https://bit.ly/3zw36kC)|
+|**Typical Salvadoran Dishes**|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://bit.ly/36XKnSB)|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4jO3Ewb)|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/2V4goFY)|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://amzn.to/3i0bdQg)|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-huawei-appgallery.svg)](https://bit.ly/3eMF251)|
+|[**Gravity Now!**](https://fanmixco.github.io/gravitynow-angular)|[![Gravity Now!](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://bit.ly/3rv7vS5)|[![Gravity Now!](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4jPKMwQ)||[![Gravity Now!](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://amzn.to/3y2egwV)|[![Gravity Now!](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-huawei-appgallery.svg)](https://bit.ly/3iBkjly)|
+|**Toastmasters Timer Lite**|[![Toastmasters Timer Lite](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://bit.ly/3zx5zeE)|[![Toastmasters Timer Lite](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4lhqRrI)||[![Toastmasters Timer Lite](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://amzn.to/3iBmaXy)|[![Toastmasters Timer Lite](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-huawei-appgallery.svg)](https://bit.ly/3l6MM5O)|
+|**Let's Stop Diabetes Premium**|||[![LSD Premium](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/3BLy1vh)|||
+|**Let's Stop Diabetes**|||[![LSD](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/3BAlVEY)|||
+|**The Wet Zone**|||[![TWZ](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/36YeWaS)|||
+|[**Federico Stories**](https://federicostories.blogspot.com)||[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4k7beB4)|||||
+
+
+_Some of my Andriod Apps can be downloaded from **Xiaomi GetApps** and **OPPO App Market**._
+
 ###  Download my .NET for Android libs
 
 |  Package  |Latest Release|Downloads|
@@ -107,25 +131,6 @@ I enjoy working where technology, strategy, and leadership intersect. Whether ad
 |:----------|:------------:|:------------:|
 |**Scrollable Tabs for Bootstrap 5**|[![npm version](https://img.shields.io/npm/v/scrolling-tabs-bootstrap-5)](https://www.npmjs.com/package/scrolling-tabs-bootstrap-5)|[![NuGet Badge SpotsDialog.Xamarin](https://img.shields.io/npm/dt/scrolling-tabs-bootstrap-5)](https://www.npmjs.com/package/scrolling-tabs-bootstrap-5/)|
 |**Simple Rating Dialogue**|[![npm version](https://img.shields.io/npm/v/simple-rating-dialogue)](https://www.npmjs.com/package/simple-rating-dialogue)|[![NuGet Badge SpotsDialog.Xamarin](https://img.shields.io/npm/dt/simple-rating-dialogue)](https://www.npmjs.com/package/simple-rating-dialogue/)|
-
-### Download My Apps for Android and Windows 11
-
-|  App  |Play Store|Galaxy Store|Microsoft Store|Amazon Appstore|Huawei AppGallery|
-|:----------|:------------:|:------------:|:------------:|:------------:|:------------:|
-|**Toastmasters Timer**|[![Toastmasters Timer](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://play.google.com/store/apps/details?id=tk.supernova.tmtimer.tk.supernova.tmtimer)||[![Toastmasters Timer](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/36Ug2EC)|||
-|**Timeless Stories: Mirrors**|[![Mirrors](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://play.google.com/store/apps/details?id=com.federiconavarrete.tstories.twa)||[![Mirrors](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://apps.microsoft.com/detail/9PL6H4P9JHGX)|[![ts-mirrors](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://www.amazon.com/dp/B0HPXLSCPW/)||
-|**Career Signal Engine**|||[![CSE](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://apps.microsoft.com/detail/9p4nqtp3mj0r)|||
-|**The Mayan Route**|[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://bit.ly/37cTxuR)|[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4u7QgWZ)||[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://amzn.to/3yjg6df)|[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-huawei-appgallery.svg)](https://bit.ly/3zw36kC)|
-|**Typical Salvadoran Dishes**|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://bit.ly/36XKnSB)|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4jO3Ewb)|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/2V4goFY)|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://amzn.to/3i0bdQg)|[![Typical Salvadoran Dishes](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-huawei-appgallery.svg)](https://bit.ly/3eMF251)|
-|[**Gravity Now!**](https://fanmixco.github.io/gravitynow-angular)|[![Gravity Now!](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://bit.ly/3rv7vS5)|[![Gravity Now!](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4jPKMwQ)||[![Gravity Now!](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://amzn.to/3y2egwV)|[![Gravity Now!](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-huawei-appgallery.svg)](https://bit.ly/3iBkjly)|
-|**Toastmasters Timer Lite**|[![Toastmasters Timer Lite](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-google-play.svg)](https://bit.ly/3zx5zeE)|[![Toastmasters Timer Lite](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4lhqRrI)||[![Toastmasters Timer Lite](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-amazon-appstore.svg)](https://amzn.to/3iBmaXy)|[![Toastmasters Timer Lite](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-huawei-appgallery.svg)](https://bit.ly/3l6MM5O)|
-|**Let's Stop Diabetes Premium**|||[![LSD Premium](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/3BLy1vh)|||
-|**Let's Stop Diabetes**|||[![LSD](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/3BAlVEY)|||
-|**The Wet Zone**|||[![TWZ](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-microsoft-store.svg)](https://bit.ly/36YeWaS)|||
-|[**Federico Stories**](https://federicostories.blogspot.com)||[![The Mayan Route](https://raw.githubusercontent.com/FANMixco/federiconavarrete/master/img/stores_badges/button-galaxy-store.svg)](https://bit.ly/4k7beB4)|||||
-
-
-_Some of my Andriod Apps can be downloaded from **Xiaomi GetApps** and **OPPO App Market**._
 
 ## My Recommended Books
 
